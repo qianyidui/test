@@ -1,0 +1,39 @@
+{
+  "name": "Willow Creek Farm",
+  "location": "Skagit Valley, Washington",
+  "tagline": "Regenerative agriculture rooted in community partnerships.",
+  "heroImage": "https://images.unsplash.com/photo-1471194402529-8e0f5a675de6?auto=format&fit=crop&w=1600&q=80&sat=-20",
+  "history": "Founded in 1984 on a third-generation dairy pasture, Willow Creek Farm has gradually transitioned 240 acres into diversified vegetable rows, grain trials, and rotational grazing blocks.",
+  "mission": "We steward healthy soil, fair-wage farm jobs, and open education so that every harvest gives back more than it takes from the land.",
+  "stats": [
+    { "label": "Certified organic acres", "value": "240" },
+    { "label": "CSA families", "value": "420" },
+    { "label": "Heirloom varietals", "value": "38" },
+    { "label": "Solar wells", "value": "12" }
+  ],
+  "highlights": [
+    {
+      "title": "Solar-powered irrigation",
+      "description": "Closed-loop wells and drip lines reduced water use by 30% in the last two seasons."
+    },
+    {
+      "title": "Pollinator corridors",
+      "description": "Wildflower alleys stretch across every fourth row to support native bees and migratory species."
+    },
+    {
+      "title": "Zero-waste wash + pack",
+      "description": "Reusable crates, rainwater capture, and compostable liners keep our packing shed landfill-free."
+    }
+  ],
+  "timeline": [
+    { "year": 1984, "milestone": "Family homestead purchased and small dairy herd introduced." },
+    { "year": 2006, "milestone": "Transitioned to certified organic and planted first 12 acres of produce." },
+    { "year": 2015, "milestone": "Installed solar wells and launched the Willow Creek CSA." },
+    { "year": 2023, "milestone": "Expanded regenerative grazing project with neighboring ranchers." }
+  ],
+  "visit": {
+    "title": "Experience harvest days up close",
+    "description": "Saturday tours and pick-your-own reservations are open from April through October. Reach out for custom group visits or educational programming.",
+    "link": "https://maps.app.goo.gl/"
+  }
+}
