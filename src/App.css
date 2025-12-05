@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f7;
+  color: #333;
+  line-height: 1.6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+/* Agricultural theme color palette */
+:root {
+  --primary-green: #2d5016;
+  --light-green: #8bc34a;
+  --soil-brown: #8b7355;
+  --cream: #f9f9f7;
+  --light-gray: #e8e8e5;
+  --dark-gray: #333;
+  --accent-gold: #d4a574;
+  --border-radius: 8px;
+  --transition: all 0.3s ease;
+}

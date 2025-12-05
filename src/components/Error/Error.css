@@ -1,0 +1,65 @@
+.error {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+  padding: 2rem;
+  background-color: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: var(--border-radius);
+  gap: 1rem;
+  text-align: center;
+}
+
+.error__icon {
+  font-size: 3rem;
+}
+
+.error__title {
+  color: var(--dark-gray);
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.error__message {
+  color: #666;
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+
+.error__button {
+  background-color: var(--primary-green);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  margin-top: 0.5rem;
+}
+
+.error__button:hover {
+  background-color: #1e3a0f;
+  transform: translateY(-2px);
+}
+
+.error__button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .error {
+    padding: 1.5rem;
+    min-height: 200px;
+  }
+
+  .error__title {
+    font-size: 1.25rem;
+  }
+
+  .error__message {
+    font-size: 0.9rem;
+  }
+}
