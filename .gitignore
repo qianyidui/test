@@ -1,0 +1,26 @@
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Go
+backend/bin/
+backend/tmp/
+backend/.env
+backend/.env.local
+backend/server
+backend/main
+
+# Environment files
+.env
+.env.local
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
